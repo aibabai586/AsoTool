@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.ASOSpy" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/aso_primary</item>
+        <item name="colorOnPrimary">@color/aso_on_primary</item>
+        <item name="colorPrimaryContainer">@color/aso_primary_container</item>
+        <item name="colorOnPrimaryContainer">@color/aso_on_primary_container</item>
+
+        <item name="colorSecondary">@color/aso_secondary</item>
+        <item name="colorOnSecondary">@color/aso_on_secondary</item>
+        <item name="colorSecondaryContainer">@color/aso_secondary_container</item>
+        <item name="colorOnSecondaryContainer">@color/aso_on_secondary_container</item>
+
+        <item name="colorTertiary">@color/aso_tertiary</item>
+        <item name="colorOnTertiary">@color/aso_on_tertiary</item>
+        <item name="colorTertiaryContainer">@color/aso_tertiary_container</item>
+        <item name="colorOnTertiaryContainer">@color/aso_on_tertiary_container</item>
+
+        <item name="android:colorBackground">@color/aso_background</item>
+        <item name="colorSurface">@color/aso_surface</item>
+        <item name="colorSurfaceVariant">@color/aso_surface_variant</item>
+        <item name="colorOnSurface">@color/aso_on_surface</item>
+        <item name="colorOnSurfaceVariant">@color/aso_on_surface_variant</item>
+        <item name="colorOutline">@color/aso_outline</item>
+        <item name="android:fontFamily">@font/public_sans</item>
+    </style>
+
+    <style name="TextAppearance.ASOSpy.Headline" parent="TextAppearance.Material3.HeadlineSmall">
+        <item name="fontFamily">@font/barlow</item>
+        <item name="android:textStyle">bold</item>
+    </style>
+
+    <style name="TextAppearance.ASOSpy.Title" parent="TextAppearance.Material3.TitleMedium">
+        <item name="fontFamily">@font/barlow</item>
+        <item name="android:textStyle">bold</item>
+    </style>
+</resources>

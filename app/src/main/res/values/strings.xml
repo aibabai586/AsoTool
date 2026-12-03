@@ -1,0 +1,28 @@
+<resources>
+    <string name="app_name">ASOSpy</string>
+    <string name="tagline">Free Public ASO Toolkit</string>
+    <string name="hero_title">Public ASO Intelligence — Free &amp; Open</string>
+    <string name="hero_subtitle">Fetch live App Store, Google Play, ASOSpy, and App-Ads.txt data with zero paywalls, zero logins, and zero Firebase.</string>
+    <string name="search_hint">Search app name, package ID, or iTunes ID…</string>
+    <string name="nav_home">Home</string>
+    <string name="nav_explore">Explore</string>
+    <string name="nav_tools">Tools</string>
+    <string name="nav_watchlist">Watchlist</string>
+    <string name="tab_live_search">Live Search</string>
+    <string name="tab_top_charts">Top Charts</string>
+    <string name="tab_new_launches">New &amp; Status</string>
+    <string name="tab_trending">Trending</string>
+    <string name="tab_keywords">Keywords</string>
+    <string name="tab_audit">ASO Audit</string>
+    <string name="tab_compare">Compare</string>
+    <string name="tab_localize">Localize</string>
+    <string name="tab_app_ads">App-Ads.txt</string>
+    <string name="tab_alerts">App Alerts</string>
+    <string name="empty_watchlist_title">No apps in this list yet</string>
+    <string name="empty_watchlist_subtitle">Search any app or open Top Charts to add apps to your local watchlist.</string>
+    <string name="cd_app_icon">App icon</string>
+    <string name="cd_hero_banner">ASO intelligence banner</string>
+    <string name="cd_empty_illustration">Empty watchlist illustration</string>
+    <string name="cd_back">Back</string>
+    <string name="cd_open_store">Open in store</string>
+</resources>

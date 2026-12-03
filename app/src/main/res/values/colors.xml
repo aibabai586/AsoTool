@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Brand Tokens (ASOSpy) -->
+    <color name="aso_primary">#7635DC</color>
+    <color name="aso_on_primary">#FFFFFF</color>
+    <color name="aso_primary_container">#EFE5FF</color>
+    <color name="aso_on_primary_container">#2A0066</color>
+
+    <color name="aso_secondary">#00A76F</color>
+    <color name="aso_on_secondary">#FFFFFF</color>
+    <color name="aso_secondary_container">#D3FCD2</color>
+    <color name="aso_on_secondary_container">#004B30</color>
+
+    <color name="aso_tertiary">#00B8D9</color>
+    <color name="aso_on_tertiary">#FFFFFF</color>
+    <color name="aso_tertiary_container">#CAFDF5</color>
+    <color name="aso_on_tertiary_container">#003768</color>
+
+    <color name="aso_warning">#FFAB00</color>
+    <color name="aso_error">#FF5630</color>
+    <color name="aso_success">#22C55E</color>
+
+    <!-- Light Neutrals -->
+    <color name="aso_background">#F4F6F8</color>
+    <color name="aso_surface">#FFFFFF</color>
+    <color name="aso_surface_variant">#ECEFF3</color>
+    <color name="aso_on_surface">#1C252E</color>
+    <color name="aso_on_surface_variant">#637381</color>
+    <color name="aso_outline">#DFE3E8</color>
+
+    <!-- Dark Neutrals -->
+    <color name="aso_background_dark">#141A21</color>
+    <color name="aso_surface_dark">#1C252E</color>
+    <color name="aso_surface_variant_dark">#28323D</color>
+    <color name="aso_on_surface_dark">#FFFFFF</color>
+    <color name="aso_on_surface_variant_dark">#919EAB</color>
+    <color name="aso_outline_dark">#333D47</color>
+</resources>

@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.ASOSpy" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="colorPrimary">#9B6BFF</item>
+        <item name="colorOnPrimary">#1A0047</item>
+        <item name="colorPrimaryContainer">#3A1980</item>
+        <item name="colorOnPrimaryContainer">#EFE5FF</item>
+
+        <item name="colorSecondary">#00D48D</item>
+        <item name="colorOnSecondary">#003823</item>
+        <item name="colorSecondaryContainer">#005235</item>
+        <item name="colorOnSecondaryContainer">#D3FCD2</item>
+
+        <item name="colorTertiary">@color/aso_tertiary</item>
+        <item name="colorOnTertiary">#003544</item>
+        <item name="colorTertiaryContainer">#004E5F</item>
+        <item name="colorOnTertiaryContainer">#CAFDF5</item>
+
+        <item name="android:colorBackground">@color/aso_background_dark</item>
+        <item name="colorSurface">@color/aso_surface_dark</item>
+        <item name="colorSurfaceVariant">@color/aso_surface_variant_dark</item>
+        <item name="colorOnSurface">@color/aso_on_surface_dark</item>
+        <item name="colorOnSurfaceVariant">@color/aso_on_surface_variant_dark</item>
+        <item name="colorOutline">@color/aso_outline_dark</item>
+        <item name="android:fontFamily">@font/public_sans</item>
+    </style>
+</resources>
